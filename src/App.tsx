@@ -298,7 +298,7 @@ export default function App() {
                 <div>
                   <h4 className="case-content-col-title">Strategy &amp; Methodology</h4>
                   <p className="case-content-col-desc">
-                    Architected a full-stack multi-tenant Company OS (FastAPI + PostgreSQL + PWA) organizing 16 tools into 4 functional AI clusters across 5 clustered tiers (₹2,999–₹44,999/mo): Content/SEO/Pixel AI, 24/7 AI Sales Closer, 4 Vertical AI engines (Warehouse StockSense, Field Force GPS, Produce Vision 512D HSV+GLCM, Urban Mobility), Strict BYOK Gemini isolation, AFW DirectPay (0%-fee ISO UPI QR / Web3 USDC / Wire), and an ECDSA NIST P-256 Merkle Trust Ledger.
+                    Architected a full-stack multi-tenant Company OS (FastAPI + Neon PostgreSQL 123 tables + Mobile Pocket PWA + 5-Plane LangGraph) uniting 18 services &amp; 39 specialist agents across 4 clusters (₹2,999–₹44,999/mo): SEO/GEO &amp; Anti-Slop Digital QA, FieldGuard GPS/OCR/GSTIN, StockSense WMS &amp; Cold-Chain IoT/3PL, Waves 1–3 Workplace OS (Departmental Chat, Shared Inbox, 2-Way WhatsApp Approvals, Procure-to-Pay 3-Way Match, People Ops Lite, Helpdesk Kanban, Living SOPs &amp; Assets), AFW DirectPay (0%-fee UPI QR/Wire), and ECDSA NIST P-256 Trust Chain + Offline Auditor Kit.
                   </p>
                 </div>
                 <div>
@@ -306,7 +306,7 @@ export default function App() {
                   <ul className="case-metrics-list">
                     <li className="case-metric-item">
                       <span className="metric-bullet" />
-                      <span>773+ automated tests passing &amp; full P1–P8 QA audit signed off</span>
+                      <span>870+ automated tests passing · 123-table Neon Postgres zero-drift</span>
                     </li>
                     <li className="case-metric-item">
                       <span className="metric-bullet" />
